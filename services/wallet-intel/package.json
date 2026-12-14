@@ -1,0 +1,14 @@
+{
+  "name": "wallet-intel",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "migrate": "node migrations/run.js",
+    "seed": "node scripts/seed-labels.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "mongodb": "^6.8.0",
+    "pg": "^8.12.0"
+  }
+}
